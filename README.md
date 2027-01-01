@@ -122,6 +122,7 @@ Prompt optimization is the systematic process of improving prompts to achieve be
 - **[Survey of Automatic Prompt Engineering (2025)](https://arxiv.org/abs/2502.11560)** - First comprehensive survey organizing methods across discrete, continuous, and hybrid optimization spaces
 - **[Systematic Survey of APO Techniques (2025)](https://arxiv.org/abs/2502.16923)** - 21-author comprehensive categorization with unifying 5-part framework across paradigms
 - **[Prompt Engineering a Prompt Engineer (PE2)](https://arxiv.org/abs/2311.05661)** - Meta-prompting with detailed descriptions and reasoning templates showing 6.3% improvement on MultiArith
+- **[Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations (PersonaEvolve)](https://arxiv.org/abs/2509.16457)** - Uses an LLM as the optimizer to iteratively rewrite agent persona prompts until the simulated crowd behavior matches expert expectations, reducing distributional divergence by 84% on average versus no steering
 
 ### Evaluation and Robustness
 
